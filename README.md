@@ -210,6 +210,6 @@ M.Sc. Software Systems | Full Stack Developer
 
 ---
 
-\<p align="center">
-&#x20; \<b>Made with ❤️, creativity, and a scoop of innovation! 🍦\</b>
-\</p>
+<p align="center">
+&#x20; <b>Made with ❤️, creativity, and a scoop of innovation! 🍦</b>
+</p>
