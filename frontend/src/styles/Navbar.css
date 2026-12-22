@@ -1,0 +1,204 @@
+
+/* =================================
+   SCOOPVERSE NAVBAR
+================================= */
+
+.navbar {
+  width: 100%;
+  min-height: 82px;
+  padding: 15px 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.97);
+  border-bottom: 1px solid #F3DCE5;
+  box-shadow: 0 4px 18px rgba(200, 95, 136, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* BRAND */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 25px;
+  font-weight: 800;
+  color: #49343D;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.brand:hover {
+  transform: scale(1.03);
+}
+
+.brand-icon {
+  font-size: 30px;
+}
+
+.brand-highlight {
+  color: #C85F88;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  position: relative;
+  color: #705C66;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: -6px;
+  background: #C85F88;
+  border-radius: 5px;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #C85F88;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
+}
+
+/* NAVIGATION ACTIONS */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.login-link {
+  text-decoration: none;
+  color: #55434A;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.login-link:hover {
+  color: #C85F88;
+}
+
+/* CART BUTTON */
+
+.cart-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 19px;
+  background: #C85F88;
+  color: #FFFFFF;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(200, 95, 136, 0.15);
+}
+
+.cart-button:hover {
+  background: #A9436D;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(200, 95, 136, 0.22);
+}
+
+/* MOBILE MENU BUTTON */
+
+.mobile-menu {
+  display: none;
+  background: none;
+  border: none;
+  color: #49343D;
+  cursor: pointer;
+  padding: 7px;
+  transition: 0.3s ease;
+}
+
+.mobile-menu:hover {
+  color: #C85F88;
+}
+
+/* =================================
+   RESPONSIVE NAVBAR
+================================= */
+
+@media (max-width: 1260px) {
+  .navbar {
+    padding: 15px 5%;
+  }
+
+  .brand {
+    font-size: 22px;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #FFFFFF;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px;
+    gap: 22px;
+    border-bottom: 1px solid #F3DCE5;
+    box-shadow: 0 8px 18px rgba(200, 95, 136, 0.10);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-actions {
+    display: none;
+  }
+}
+
+@media (max-width: 450px) {
+  .navbar {
+    min-height: 72px;
+  }
+
+  .brand {
+    font-size: 20px;
+  }
+
+  .brand-icon {
+    font-size: 25px;
+  }
+}
+
+/* keep every link on one line when many are showing (logged-in users see 7) */
+.nav-links a { white-space: nowrap; }
+@media (min-width: 1261px) and (max-width: 1400px) {
+  .nav-links { gap: 18px; }
+  .nav-links a { font-size: 14px; }
+}

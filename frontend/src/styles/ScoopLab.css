@@ -1,0 +1,501 @@
+
+/* =================================
+   SCOOPLAB PAGE
+================================= */
+
+.scooplab-page {
+  min-height: 100vh;
+  background: #FFF7FA;
+  color: #49343D;
+  padding-bottom: 70px;
+}
+
+/* HERO */
+
+.scooplab-hero {
+  text-align: center;
+  padding: 65px 20px;
+  background: linear-gradient(135deg, #FCE0EA, #FFF1F6);
+}
+
+.scooplab-hero > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #C85F88;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.scooplab-hero h1 {
+  font-size: clamp(32px, 5vw, 48px);
+  margin: 15px 0;
+  font-weight: 800;
+}
+
+.scooplab-hero h1 span {
+  color: #C85F88;
+}
+
+.scooplab-hero p {
+  color: #8B737D;
+  font-size: 15px;
+}
+
+/* MAIN CONTAINER */
+
+.scooplab-container {
+  max-width: 1200px;
+  width: 90%;
+  margin: 45px auto;
+}
+
+.scooplab-layout {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.scooplab-options {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* BUILDER SECTIONS */
+
+.builder-section {
+  background: #FFFFFF;
+  border: 1px solid #F3DCE5;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(200, 95, 136, 0.07);
+}
+
+.builder-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.step-number {
+  width: 42px;
+  height: 42px;
+  border-radius: 13px;
+  background: #FCE4ED;
+  color: #C85F88;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.builder-heading h2 {
+  font-size: 20px;
+  margin-bottom: 5px;
+  font-weight: 700;
+}
+
+.builder-heading p {
+  color: #9A838D;
+  font-size: 13px;
+}
+
+/* BUILDER OPTIONS */
+
+.builder-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 13px;
+}
+
+.builder-option {
+  position: relative;
+  min-height: 125px;
+  padding: 15px 8px;
+  border: 1px solid #F3DCE5;
+  border-radius: 15px;
+  background: #FFFAFC;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #49343D;
+}
+
+.builder-option:hover {
+  border-color: #E88EAF;
+  background: #FFF2F6;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(200, 95, 136, 0.10);
+}
+
+.builder-option.selected {
+  border: 2px solid #C85F88;
+  background: #FFF0F5;
+  box-shadow: 0 4px 14px rgba(200, 95, 136, 0.10);
+}
+
+.option-emoji {
+  font-size: 32px;
+}
+
+.builder-option strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.builder-option > span:not(.option-emoji) {
+  color: #C85F88;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.selected-check {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  color: #C85F88;
+}
+
+/* CONTAINER OPTIONS */
+
+.container-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.container-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 17px;
+  background: #FFFAFC;
+  border: 1px solid #F3DCE5;
+  border-radius: 14px;
+  cursor: pointer;
+  color: #49343D;
+  transition: all 0.3s ease;
+}
+
+.container-option:hover {
+  border-color: #E88EAF;
+  background: #FFF2F6;
+}
+
+.container-option.selected {
+  background: #FFF0F5;
+  border: 2px solid #C85F88;
+}
+
+.container-option > span {
+  font-size: 27px;
+}
+
+.container-option strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.container-option small {
+  color: #C85F88;
+  margin-left: auto;
+  font-weight: 700;
+}
+
+.container-option svg {
+  color: #C85F88;
+}
+
+/* PREVIEW PANEL */
+
+.scooplab-preview {
+  position: sticky;
+  top: 20px;
+  background: #FFFFFF;
+  border: 1px solid #F3DCE5;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(200, 95, 136, 0.09);
+}
+
+.preview-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #C85F88;
+  margin-bottom: 20px;
+}
+
+.preview-top h2 {
+  color: #49343D;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+/* ICE CREAM PREVIEW */
+
+.icecream-preview {
+  text-align: center;
+  background: linear-gradient(135deg, #FFF0F5, #FFF8FA);
+  border: 1px solid #F9E2EB;
+  border-radius: 16px;
+  padding: 30px 15px;
+}
+
+.preview-scoop {
+  display: block;
+  font-size: 58px;
+  min-height: 65px;
+}
+
+.icecream-preview h3 {
+  margin: 12px 0 8px;
+  font-size: 17px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.icecream-preview p {
+  color: #9A838D;
+  font-size: 13px;
+}
+
+/* PRICE SUMMARY */
+
+.preview-summary {
+  margin-top: 25px;
+}
+
+.preview-summary h3 {
+  font-size: 17px;
+  margin-bottom: 17px;
+  font-weight: 700;
+}
+
+.preview-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 14px 0;
+  font-size: 14px;
+  color: #8B737D;
+  gap: 12px;
+}
+
+.preview-row strong {
+  color: #49343D;
+}
+
+.preview-divider {
+  height: 1px;
+  background: #F3DCE5;
+  margin: 20px 0;
+}
+
+.preview-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+}
+
+.preview-total strong {
+  font-size: 25px;
+  color: #C85F88;
+}
+
+/* ADD TO CART BUTTON */
+
+.custom-add-btn {
+  width: 100%;
+  padding: 15px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 12px;
+  background: #C85F88;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.custom-add-btn:hover {
+  background: #A9436D;
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(200, 95, 136, 0.22);
+}
+
+/* SUCCESS MESSAGE */
+
+.scooplab-success {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 15px;
+  padding: 12px;
+  background: #F0FAF3;
+  color: #26834D;
+  border: 1px solid #D9F0E0;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.scooplab-success svg {
+  flex-shrink: 0;
+}
+
+/* RESET BUTTON */
+
+.reset-builder-btn {
+  width: 100%;
+  padding: 13px;
+  margin-top: 12px;
+  border: 1px solid #F3DCE5;
+  border-radius: 12px;
+  background: #FFFFFF;
+  color: #C85F88;
+  font-weight: 600;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.reset-builder-btn:hover {
+  background: #FFF0F5;
+  border-color: #E88EAF;
+}
+
+/* VIEW CART LINK */
+
+.view-cart-link {
+  display: block;
+  text-align: center;
+  margin-top: 18px;
+  text-decoration: none;
+  color: #C85F88;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.view-cart-link:hover {
+  color: #A9436D;
+  text-decoration: underline;
+}
+
+/* BOTTOM NOTE */
+
+.scooplab-note {
+  margin-top: 35px;
+  padding: 18px;
+  background: #FCE8F0;
+  color: #A9436D;
+  border: 1px solid #F5D5E2;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 900px) {
+  .scooplab-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .scooplab-preview {
+    position: static;
+  }
+}
+
+@media (max-width: 550px) {
+  .scooplab-container {
+    width: 94%;
+  }
+
+  .scooplab-hero {
+    padding: 45px 15px;
+  }
+
+  .builder-section {
+    padding: 17px;
+  }
+
+  .builder-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .container-options {
+    grid-template-columns: 1fr;
+  }
+
+  .builder-heading h2 {
+    font-size: 17px;
+  }
+
+  .scooplab-preview {
+    padding: 18px;
+  }
+}
+
+/* ANIMATED ICE CREAM CREATION */
+
+.scooplab-animation {
+  text-align: center;
+  background: #FFF0F5;
+  border: 1px solid #F3DCE5;
+  border-radius: 20px;
+  padding: 15px;
+  margin: 20px 0;
+  overflow: hidden;
+}
+
+.scooplab-animation img {
+  width: 100%;
+  max-width: 280px;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 15px;
+  display: block;
+  margin: auto;
+}
+
+.scooplab-animation h3 {
+  color: #C85F88;
+  font-size: 17px;
+  margin: 12px 0 5px;
+}
+
+.scooplab-animation p {
+  color: #806C75;
+  font-size: 12px;
+}
+
+@media (max-width: 550px) {
+  .scooplab-animation img {
+    height: 190px;
+  }
+}

@@ -1,0 +1,44 @@
+.account-hero { text-align: center; padding: 56px 5% 40px; background: linear-gradient(160deg, #FFF1F6, #FDE4EE); }
+.account-hero span { font-size: 13px; font-weight: 600; letter-spacing: 1px; color: #C85F88; }
+.account-hero h1 { font-size: clamp(30px, 5vw, 46px); margin: 8px 0; }
+.account-hero em { font-style: normal; color: #C85F88; }
+.account-container { max-width: 1100px; margin: 0 auto; padding: 36px 5% 50px; min-height: 40vh; }
+.account-empty { text-align: center; padding: 30px 0; }
+.account-empty img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; margin: 0 auto 14px; }
+.account-btn {
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 14px;
+  background: #C85F88; color: #fff; padding: 12px 24px; border-radius: 24px; font-weight: 600;
+}
+.account-btn:hover { background: #A9436D; }
+
+.recipe-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+.recipe-card {
+  background: #fff; border: 1px solid #F3DCE5; border-radius: 20px; padding: 22px;
+  box-shadow: 0 8px 25px rgba(200,95,136,.08); display: flex; flex-direction: column; gap: 10px;
+}
+.recipe-card h3 { font-size: 18px; }
+.recipe-card dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; font-size: 13px; }
+.recipe-card dt { color: #8B737D; }
+.recipe-card dd { color: #49343D; font-weight: 500; }
+.recipe-price { font-size: 22px; color: #C85F88; }
+.recipe-actions { display: flex; gap: 8px; margin-top: auto; }
+.recipe-actions button {
+  display: inline-flex; align-items: center; gap: 6px; padding: 9px 14px;
+  border-radius: 12px; border: 1.5px solid #C85F88; background: #fff; color: #C85F88; font-weight: 600; font-size: 13px;
+}
+.recipe-actions button:first-child { background: #C85F88; color: #fff; }
+.recipe-actions button.danger { margin-left: auto; border-color: #f0c4c0; color: #b42318; }
+
+.order-list { display: grid; gap: 18px; }
+.order-card { background: #fff; border: 1px solid #F3DCE5; border-radius: 20px; padding: 22px; box-shadow: 0 8px 25px rgba(200,95,136,.08); }
+.order-card header { display: flex; justify-content: space-between; align-items: flex-start; }
+.order-card header strong { font-size: 22px; color: #C85F88; }
+.order-card small { color: #8B737D; }
+.order-progress { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); margin: 20px 0; position: relative; }
+.order-progress li { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 13px; color: #a8939c; font-weight: 600; }
+.order-progress li.done { color: #C85F88; }
+.order-progress .dot { width: 36px; height: 36px; border-radius: 50%; background: #F3DCE5; display: grid; place-items: center; color: #a8939c; }
+.order-progress li.done .dot { background: #C85F88; color: #fff; }
+.order-cancelled { display: flex; gap: 8px; align-items: center; color: #b42318; margin: 16px 0; }
+.order-items { list-style: none; border-top: 1px solid #F3DCE5; padding-top: 12px; display: grid; gap: 6px; font-size: 14px; }
+.order-items li { display: flex; justify-content: space-between; gap: 12px; }
