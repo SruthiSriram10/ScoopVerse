@@ -1,6 +1,6 @@
 # 🍦 ScoopVerse
 
-### A Smart & Interactive Ice Cream Shopping Platform
+<p align="center"> A Smart & Interactive Ice Cream Shopping Platform </b> </p>
 
 <p align="center">   <b>Discover. Customize. Experience.</b> </p>
 
